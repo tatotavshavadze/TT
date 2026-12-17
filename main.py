@@ -1,39 +1,26 @@
-dog_name = "ცუგა"
-print (dog_name, type (dog_name))
+first_name = input("First name: ")
+last_name = input("Last name: ")
 
-dog_age = 6
-print (dog_age, type (dog_age))
+first_name = first_name.strip().capitalize()
+last_name = last_name.strip().capitalize()
 
-dog_size = 127.2
-print (dog_size, type (dog_size))
+print(first_name, last_name)
 
-is_dog_vaccinated = True
-print (is_dog_vaccinated, type(is_dog_vaccinated))
+###########################################
 
-dog_birth_year = int(input("დაბადების წელი: "))
-age = 2026 - dog_birth_year
-print(dog_name, age, "წლის")
+text = "My favorite thing is Python"
 
-dog_age_bool = (age == 0)
-print (dog_age_bool)
+new_text = text.replace("thing", "language")
+print(new_text)
 
-dog_age_bool = (age == 6)
-print (dog_age_bool)
+python_index = text.find("Python")
+print(python_index)
 
-dog_age_bool = (age != 0)
-print (dog_age_bool)
+print(text[12:])
 
-dog_age_bool = (age != 6)
-print (dog_age_bool)
+############################################
 
-dog_age_bool = (age > 0)
-print (dog_age_bool)
+name = input("Name: ")
+company = input("Company: ")
 
-dog_age_bool = (age < 0)
-print (dog_age_bool)
-
-dog_age_bool = (age %2 == 0 )
-print (dog_age_bool)
-
-
-
+print(f"Hello {name}, your workspace is {company}.")
